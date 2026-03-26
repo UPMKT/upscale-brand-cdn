@@ -1,0 +1,548 @@
+/* ════════════════════════════════════════════════════════════
+   UP SCALE CRM — BRAND OVERRIDE CSS
+   CDN: https://UPMKT.github.io/upscale-brand-cdn/upscale-brand.css
+
+   Marca: UP Marketing & Comunicacao
+   Paleta: #476FEF (Blue) | #303DF0 (Deep) | #150C2B (Dark) | #F2F2F2 (Light)
+   Font: Montserrat (body) | Inter (complementar)
+
+   @author William Gouveia / UP Marketing
+   @version 2.0 — Full Brand Override
+   ════════════════════════════════════════════════════════════ */
+
+/* ═══ GOOGLE FONTS IMPORT ═══ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ═══ CSS VARIABLES — UP BRAND TOKENS ═══ */
+:root {
+  /* Core Brand */
+  --up-blue: #476FEF;
+  --up-blue-deep: #303DF0;
+  --up-dark: #150C2B;
+  --up-light: #F2F2F2;
+
+  /* Extended Palette */
+  --up-blue-soft: rgba(71, 111, 239, 0.12);
+  --up-blue-glow: rgba(71, 111, 239, 0.25);
+  --up-blue-hover: #5A80F5;
+  --up-blue-deep-hover: #4050F5;
+
+  /* Backgrounds */
+  --up-bg: #0D0820;
+  --up-bg2: #120A28;
+  --up-bg3: #1A1035;
+  --up-surface: rgba(71, 111, 239, 0.04);
+  --up-surface-hover: rgba(71, 111, 239, 0.08);
+
+  /* Text */
+  --up-text: #FFFFFF;
+  --up-text-sub: #B0B8D0;
+  --up-text-dim: #7B82A0;
+  --up-text-muted: #4E5475;
+
+  /* Semantic */
+  --up-green: #46d369;
+  --up-orange: #ff8c42;
+  --up-red: #ff4757;
+  --up-cyan: #22d3ee;
+
+  /* Lines */
+  --up-line: rgba(71, 111, 239, 0.08);
+  --up-line-strong: rgba(71, 111, 239, 0.18);
+
+  /* Gradients */
+  --up-gradient-primary: linear-gradient(135deg, #476FEF 0%, #303DF0 100%);
+  --up-gradient-hero: linear-gradient(180deg, #0D0820 0%, #150C2B 50%, #0D0820 100%);
+  --up-gradient-cta: linear-gradient(135deg, #303DF0 0%, #476FEF 50%, #5A80F5 100%);
+  --up-gradient-glow: linear-gradient(135deg, rgba(71, 111, 239, 0.3) 0%, rgba(48, 61, 240, 0.1) 100%);
+
+  /* Shadows */
+  --up-shadow-sm: 0 2px 8px rgba(21, 12, 43, 0.3);
+  --up-shadow-md: 0 4px 16px rgba(21, 12, 43, 0.4);
+  --up-shadow-lg: 0 8px 32px rgba(21, 12, 43, 0.5);
+  --up-shadow-glow: 0 0 40px rgba(71, 111, 239, 0.18);
+  --up-shadow-cta: 0 0 30px rgba(71, 111, 239, 0.35), 0 0 60px rgba(48, 61, 240, 0.15);
+}
+
+/* ═══ GLOBAL OVERRIDES ═══ */
+
+/* Typography — trocar todas as fontes para Montserrat + Inter */
+body,
+body *,
+.hl_page-creator *,
+[class*="section"] *,
+p, span, li, a, div {
+  font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+[class*="heading"],
+[class*="Heading"],
+[class*="headline"],
+[class*="Headline"],
+.hl-heading,
+.hl_page-creator h1,
+.hl_page-creator h2,
+.hl_page-creator h3,
+.hl_page-creator h4 {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* ═══ REMOVER LARANJA — SUBSTITUIR POR UP BLUE ═══ */
+
+/* Todos os elementos com cor laranja → UP Blue */
+[style*="color: rgb(244, 119, 21)"],
+[style*="color: #f47715"],
+[style*="color: #cc6600"],
+[style*="color: rgb(204, 102, 0)"],
+[style*="color: #f6ad55"],
+[style*="color: rgb(246, 173, 85)"],
+[style*="color: #F47715"],
+[style*="color: #CC6600"] {
+  color: var(--up-blue) !important;
+}
+
+/* Background laranja → UP Blue */
+[style*="background-color: rgb(244, 119, 21)"],
+[style*="background-color: #f47715"],
+[style*="background-color: #cc6600"],
+[style*="background-color: #F47715"],
+[style*="background: rgb(244, 119, 21)"],
+[style*="background: #f47715"],
+[style*="background: #F47715"] {
+  background-color: var(--up-blue) !important;
+  background: var(--up-gradient-cta) !important;
+}
+
+/* Border laranja → UP Blue */
+[style*="border-color: #f47715"],
+[style*="border-color: rgb(244, 119, 21)"],
+[style*="border-color: #cc6600"],
+[style*="border-color: #F47715"],
+[style*="border: 2px solid rgb(244, 119, 21)"],
+[style*="border: 3px solid rgb(244, 119, 21)"] {
+  border-color: var(--up-blue) !important;
+}
+
+/* Box-shadow laranja → UP Blue glow */
+[style*="box-shadow"][style*="#f17514"],
+[style*="box-shadow"][style*="f47715"],
+[style*="box-shadow"][style*="F47715"] {
+  box-shadow: 0 0 3px 2px rgba(71, 111, 239, 0.5) inset !important;
+}
+
+/* ═══ BACKGROUNDS — DARK THEME UP ═══ */
+
+/* Body e fundos principais */
+body,
+.hl_page-creator,
+#preview-container,
+.hl-page-preview {
+  background-color: var(--up-bg) !important;
+}
+
+/* Secoes escuras */
+[style*="background-color: rgb(13, 13, 13)"],
+[style*="background-color: #0d0d0d"],
+[style*="background-color: rgb(23, 22, 22)"],
+[style*="background-color: #171616"],
+[style*="background-color: rgb(26, 26, 26)"],
+[style*="background-color: #1a1a1a"],
+[style*="background-color: rgb(0, 0, 0)"],
+[style*="background-color: #000000"],
+[style*="background-color: #202020"],
+[style*="background-color: #1b1b1b"] {
+  background-color: var(--up-bg) !important;
+}
+
+/* Cards e containers de depoimentos */
+[style*="background-color: #262626"],
+[style*="background-color: rgb(38, 38, 38)"],
+[style*="background-color: #1a1a1a"] {
+  background-color: var(--up-bg2) !important;
+  border: 1px solid var(--up-line) !important;
+  border-radius: 16px !important;
+}
+
+/* ═══ GRADIENTS — HERO & CTAs ═══ */
+
+/* Hero gradient azul generico → UP gradient */
+[style*="linear-gradient"][style*="#1155c2"],
+[style*="linear-gradient"][style*="#0735ed"],
+[style*="linear-gradient"][style*="#040357"],
+[style*="background: linear-gradient(0deg, rgb(17, 85, 194)"],
+[style*="background: linear-gradient(0deg, #1155c2"] {
+  background: linear-gradient(180deg, var(--up-blue) 0%, var(--up-dark) 100%) !important;
+}
+
+/* ═══ BOTOES — CTAs ═══ */
+
+/* Botao primario (laranja/azul → UP gradient) */
+button,
+.btn,
+[class*="button"],
+[class*="Button"],
+a[class*="btn"],
+input[type="submit"],
+.hl-button,
+[style*="background"][style*="f47715"],
+[style*="background"][style*="F47715"],
+[style*="background-color"][style*="f47715"] {
+  background: var(--up-gradient-cta) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  transition: all 0.3s cubic-bezier(0.17, 0.67, 0.35, 1.05) !important;
+  box-shadow: var(--up-shadow-md) !important;
+  text-transform: none !important;
+}
+
+button:hover,
+.btn:hover,
+[class*="button"]:hover,
+[class*="Button"]:hover,
+a[class*="btn"]:hover,
+.hl-button:hover {
+  box-shadow: var(--up-shadow-cta) !important;
+  transform: translateY(-2px) !important;
+  filter: brightness(1.1) !important;
+}
+
+/* ═══ TEXTOS ═══ */
+
+/* Texto principal — garantir branco limpo */
+[style*="color: #e6e6e6"],
+[style*="color: rgb(230, 230, 230)"] {
+  color: var(--up-text) !important;
+}
+
+/* Subtexto */
+[style*="color: #b3b3b3"],
+[style*="color: rgb(179, 179, 179)"],
+[style*="color: #a0aec0"],
+[style*="color: rgb(160, 174, 192)"],
+[style*="color: #8893A8"] {
+  color: var(--up-text-sub) !important;
+}
+
+/* Texto dimmed */
+[style*="color: #565A7C"],
+[style*="color: #C9D8E0"] {
+  color: var(--up-text-dim) !important;
+}
+
+/* ═══ LINKS ═══ */
+a {
+  color: var(--up-blue) !important;
+  transition: color 0.2s ease !important;
+}
+
+a:hover {
+  color: var(--up-blue-hover) !important;
+}
+
+/* ═══ BORDERS — REFINAMENTO ═══ */
+
+/* Remover borders pretos pesados, trocar por linhas sutis */
+[style*="border: 2px solid rgb(0, 0, 0)"],
+[style*="border: 3px solid rgb(0, 0, 0)"],
+[style*="border: 2px solid #000"],
+[style*="border: 3px solid #000"],
+[style*="border-color: #000000"],
+[style*="border-color: rgb(0, 0, 0)"] {
+  border-color: var(--up-line-strong) !important;
+  border-width: 1px !important;
+}
+
+/* ═══ CARDS & SURFACES ═══ */
+
+/* Glass card pattern para containers */
+[class*="card"],
+[class*="Card"],
+[class*="testimonial"],
+[class*="Testimonial"],
+.hl-card {
+  background: var(--up-surface) !important;
+  border: 1px solid var(--up-line) !important;
+  border-radius: 16px !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  transition: all 0.3s ease !important;
+}
+
+[class*="card"]:hover,
+[class*="Card"]:hover,
+.hl-card:hover {
+  background: var(--up-surface-hover) !important;
+  border-color: var(--up-line-strong) !important;
+  box-shadow: var(--up-shadow-glow) !important;
+}
+
+/* ═══ LOGO CAROUSEL / PARTNER SECTION ═══ */
+
+/* Fundo da secao de logos → escuro UP */
+[style*="background: linear-gradient"][style*="white"],
+[style*="background: linear-gradient"][style*="#f3f3f3"],
+[style*="background-color: white"],
+[style*="background-color: #ffffff"],
+[style*="background-color: rgb(255, 255, 255)"] {
+  background: var(--up-bg2) !important;
+}
+
+/* Logos — dar um toque de brilho */
+[class*="logo-item"] img,
+[class*="partner"] img,
+[class*="carousel"] img {
+  filter: brightness(0.85) saturate(0.9) !important;
+  transition: filter 0.3s ease !important;
+}
+
+[class*="logo-item"] img:hover,
+[class*="partner"] img:hover,
+[class*="carousel"] img:hover {
+  filter: brightness(1) saturate(1) !important;
+}
+
+/* ═══ INPUTS & FORMS ═══ */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+textarea,
+select,
+.hl-input,
+[class*="input"],
+[class*="Input"] {
+  background: var(--up-bg2) !important;
+  border: 1px solid var(--up-line-strong) !important;
+  border-radius: 10px !important;
+  color: var(--up-text) !important;
+  font-family: 'Inter', 'Montserrat', sans-serif !important;
+  padding: 12px 16px !important;
+  transition: all 0.3s ease !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.hl-input:focus {
+  border-color: var(--up-blue) !important;
+  box-shadow: 0 0 0 3px var(--up-blue-soft) !important;
+  outline: none !important;
+}
+
+::placeholder {
+  color: var(--up-text-muted) !important;
+  opacity: 1 !important;
+}
+
+/* ═══ SCROLLBAR CUSTOM ═══ */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--up-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--up-line-strong);
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--up-blue);
+}
+
+/* ═══ SELECAO DE TEXTO ═══ */
+
+::selection {
+  background: rgba(71, 111, 239, 0.3);
+  color: #fff;
+}
+
+::-moz-selection {
+  background: rgba(71, 111, 239, 0.3);
+  color: #fff;
+}
+
+/* ═══ ANIMACOES SUAVES ═══ */
+
+/* Fade-in para secoes */
+[class*="section"],
+[class*="Section"],
+.hl-section {
+  animation: upFadeIn 0.6s ease-out forwards;
+}
+
+@keyframes upFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Glow pulse para CTAs */
+@keyframes upGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(71, 111, 239, 0.2), 0 0 40px rgba(48, 61, 240, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(71, 111, 239, 0.35), 0 0 60px rgba(48, 61, 240, 0.2);
+  }
+}
+
+/* Aplicar glow pulse no botao principal CTA */
+[class*="cta"] button,
+[class*="CTA"] button,
+[class*="hero"] button,
+[class*="Hero"] button {
+  animation: upGlowPulse 3s ease-in-out infinite !important;
+}
+
+/* ═══ AZUL GENERICO → UP BLUE ═══ */
+
+/* Substituir azuis genericos do site por UP blue */
+[style*="color: #0038FF"],
+[style*="color: rgb(0, 56, 255)"],
+[style*="color: #0735ed"],
+[style*="color: rgb(7, 53, 237)"],
+[style*="color: #1155c2"],
+[style*="color: rgb(17, 85, 194)"] {
+  color: var(--up-blue) !important;
+}
+
+[style*="background-color: #0038FF"],
+[style*="background-color: rgb(0, 56, 255)"],
+[style*="background-color: #0735ed"],
+[style*="background-color: rgb(7, 53, 237)"] {
+  background-color: var(--up-blue) !important;
+}
+
+/* ═══ AZUL CLARO / CYAN GENERICO → UP BLUE ═══ */
+
+[style*="color: #1ab6eb"],
+[style*="color: rgb(26, 182, 235)"],
+[style*="color: #3196e8"],
+[style*="color: rgb(49, 150, 232)"] {
+  color: var(--up-blue) !important;
+}
+
+/* ═══ RESPONSIVO — MOBILE REFINEMENTS ═══ */
+
+@media (max-width: 768px) {
+  h1, [class*="heading"] h1 {
+    font-size: 32px !important;
+    line-height: 1.15 !important;
+  }
+
+  h2, [class*="heading"] h2 {
+    font-size: 26px !important;
+    line-height: 1.2 !important;
+  }
+
+  button,
+  .btn,
+  [class*="button"],
+  a[class*="btn"],
+  .hl-button {
+    font-size: 15px !important;
+    padding: 14px 28px !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 480px) {
+  h1, [class*="heading"] h1 {
+    font-size: 28px !important;
+    line-height: 1.15 !important;
+  }
+
+  h2, [class*="heading"] h2 {
+    font-size: 22px !important;
+  }
+
+  body {
+    font-size: 15px !important;
+  }
+}
+
+/* ═══ BADGES / TAGS ═══ */
+
+[class*="badge"],
+[class*="Badge"],
+[class*="tag"],
+[class*="Tag"],
+[class*="chip"],
+[class*="Chip"] {
+  background: var(--up-blue-soft) !important;
+  color: var(--up-blue) !important;
+  border: 1px solid rgba(71, 111, 239, 0.2) !important;
+  border-radius: 100px !important;
+  font-family: 'Inter', 'Montserrat', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 13px !important;
+  padding: 4px 14px !important;
+}
+
+/* ═══ FOOTER ═══ */
+
+footer,
+[class*="footer"],
+[class*="Footer"] {
+  background: var(--up-bg) !important;
+  border-top: 1px solid var(--up-line) !important;
+}
+
+footer a,
+[class*="footer"] a,
+[class*="Footer"] a {
+  color: var(--up-text-sub) !important;
+}
+
+footer a:hover,
+[class*="footer"] a:hover {
+  color: var(--up-blue) !important;
+}
+
+/* ═══ OVERRIDE FINAL — GARANTIR QUE NENHUM LARANJA SOBROU ═══ */
+
+/* Nuclear: qualquer elemento inline com orange */
+[style*="orange"],
+[style*="Orange"],
+[style*="#ff8c00"],
+[style*="#FF8C00"],
+[style*="#e67300"],
+[style*="#E67300"],
+[style*="#ff6600"],
+[style*="#FF6600"],
+[style*="#f17514"],
+[style*="#F17514"] {
+  color: var(--up-blue) !important;
+}
+
+/* ═══ UP MARKETING WATERMARK ═══ */
+
+body::after {
+  content: '';
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--up-gradient-primary);
+  z-index: 9999;
+  pointer-events: none;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UP Scale — Brand CDN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --up-blue: #476FEF;
+      --up-blue-deep: #303DF0;
+      --up-dark: #150C2B;
+      --bg: #0D0820;
+      --bg2: #120A28;
+      --text: #FFFFFF;
+      --sub: #B0B8D0;
+      --dim: #7B82A0;
+      --line: rgba(71, 111, 239, 0.08);
+      --line-strong: rgba(71, 111, 239, 0.18);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    .container { max-width: 640px; padding: 48px 32px; text-align: center; }
+    .logo { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 28px; margin-bottom: 8px; }
+    .logo span { background: linear-gradient(135deg, #476FEF, #303DF0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sub { color: var(--sub); font-size: 14px; margin-bottom: 40px; }
+    .card { background: rgba(71, 111, 239, 0.04); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 16px; text-align: left; }
+    .card h3 { font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; color: var(--up-blue); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .code { background: var(--bg2); border: 1px solid var(--line-strong); border-radius: 8px; padding: 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--sub); overflow-x: auto; line-height: 1.6; white-space: pre; }
+    .code .tag { color: #ff4757; }
+    .code .attr { color: var(--up-blue); }
+    .code .val { color: #46d369; }
+    .code .cmt { color: var(--dim); }
+    .status { display: inline-flex; align-items: center; gap: 8px; background: rgba(70, 211, 105, 0.08); border: 1px solid rgba(70, 211, 105, 0.2); border-radius: 100px; padding: 6px 16px; font-size: 12px; color: #46d369; margin-bottom: 32px; }
+    .dot { width: 6px; height: 6px; border-radius: 50%; background: #46d369; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .footer { color: var(--dim); font-size: 12px; margin-top: 32px; }
+    .footer a { color: var(--up-blue); text-decoration: none; }
+    .copy-btn { background: linear-gradient(135deg, #303DF0, #476FEF); border: none; color: white; padding: 8px 20px; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 500; cursor: pointer; margin-top: 12px; transition: all 0.2s; }
+    .copy-btn:hover { filter: brightness(1.15); transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo"><span>UP</span> Scale — Brand CDN</div>
+    <div class="sub">CSS override hospedado para upscalecrm.online</div>
+    <div class="status"><span class="dot"></span> CSS ativo e servindo</div>
+
+    <div class="card">
+      <h3>Usar no GoHighLevel</h3>
+      <div class="code"><span class="cmt">&lt;!-- Cole no Head Tracking Code do GHL --&gt;</span>
+<span class="tag">&lt;link</span> <span class="attr">rel</span>=<span class="val">"stylesheet"</span>
+  <span class="attr">href</span>=<span class="val">"https://upmkt.github.io/upscale-brand-cdn/upscale-brand.css"</span><span class="tag">/&gt;</span></div>
+      <button class="copy-btn" onclick="navigator.clipboard.writeText('&lt;link rel=&quot;stylesheet&quot; href=&quot;https://upmkt.github.io/upscale-brand-cdn/upscale-brand.css&quot;/&gt;');this.textContent='Copiado!'">Copiar codigo</button>
+    </div>
+
+    <div class="card">
+      <h3>CDN alternativo (jsDelivr)</h3>
+      <div class="code"><span class="tag">&lt;link</span> <span class="attr">rel</span>=<span class="val">"stylesheet"</span>
+  <span class="attr">href</span>=<span class="val">"https://cdn.jsdelivr.net/gh/UPMKT/upscale-brand-cdn@main/upscale-brand.css"</span><span class="tag">/&gt;</span></div>
+      <button class="copy-btn" onclick="navigator.clipboard.writeText('&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/UPMKT/upscale-brand-cdn@main/upscale-brand.css&quot;/&gt;');this.textContent='Copiado!'">Copiar codigo</button>
+    </div>
+
+    <div class="card">
+      <h3>Paleta aplicada</h3>
+      <div style="display:flex;gap:8px;margin-top:4px;">
+        <div style="width:48px;height:48px;border-radius:10px;background:#476FEF;" title="#476FEF"></div>
+        <div style="width:48px;height:48px;border-radius:10px;background:#303DF0;" title="#303DF0"></div>
+        <div style="width:48px;height:48px;border-radius:10px;background:#150C2B;" title="#150C2B"></div>
+        <div style="width:48px;height:48px;border-radius:10px;background:#0D0820;" title="#0D0820"></div>
+        <div style="width:48px;height:48px;border-radius:10px;background:#F2F2F2;" title="#F2F2F2"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      UP Marketing & Comunicacao — <a href="https://upscalecrm.online">upscalecrm.online</a>
+    </div>
+  </div>
+</body>
+</html>
